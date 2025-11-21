@@ -1,0 +1,38 @@
+body {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    background-image: url('assets\finance.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logo-icon {
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-color: lightgray;
+    background-image: url('assets/icon.png');
+    background-size: cover;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.slide-in {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideIn 1s ease-out forwards;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
